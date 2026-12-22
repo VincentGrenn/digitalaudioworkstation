@@ -1,0 +1,25 @@
+{
+  "name": "digitalaudioworkstation",
+  "version": "1.0.0",
+  "description": "I think that the repository name is self-explanatory.",
+  "homepage": "https://github.com/VincentGrenn/digitalaudioworkstation#readme",
+  "bugs": {
+    "url": "https://github.com/VincentGrenn/digitalaudioworkstation/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/VincentGrenn/digitalaudioworkstation.git"
+  },
+  "license": "MIT",
+  "author": "Vincent Grenn",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/typescript": "^0.4.29",
+    "typescript": "^7.1.2"
+  }
+}
