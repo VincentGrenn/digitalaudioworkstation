@@ -15,7 +15,8 @@
   "type": "module",
   "main": "main.js",
   "scripts": {
-    "start": "node main.js"
+    "dev": "node ./dist/main.js",
+    "build": "tsc -b"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
